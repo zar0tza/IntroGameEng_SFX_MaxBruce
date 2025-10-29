@@ -48,9 +48,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3b0254f12c0a58a4b80966678ee45609, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  cameraRoot: {fileID: 1919791148901302686}
   currentMovementState: 0
   characterVelocity: 0
+  debugLogEnabled: 0
   moveEnabled: 1
   lookEnabled: 1
   jumpEnabled: 1
@@ -58,7 +58,6 @@ MonoBehaviour:
   holdToSprint: 1
   crouchEnabled: 1
   holdToCrouch: 1
-  moveSpeed: 5
   crouchMoveSpeed: 2
   walkMoveSpeed: 4
   sprintMoveSpeed: 7
@@ -267,8 +266,8 @@ Camera:
   m_GameObject: {fileID: 6382275311429889773}
   m_Enabled: 1
   serializedVersion: 2
-  m_ClearFlags: 1
-  m_BackGroundColor: {r: 0.19215687, g: 0.3019608, b: 0.4745098, a: 0}
+  m_ClearFlags: 2
+  m_BackGroundColor: {r: 0, g: 0, b: 0, a: 0}
   m_projectionMatrixMode: 1
   m_GateFitMode: 2
   m_FOVAxisMode: 0
@@ -386,7 +385,7 @@ Transform:
   m_GameObject: {fileID: 7609394850969057355}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 1.6, z: 0}
+  m_LocalPosition: {x: 0, y: 1.6, z: -0.063}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
